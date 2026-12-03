@@ -10,5 +10,7 @@ if "%JAVA_HOME%"=="D:\" (
     if exist "%TEMP%\campus-jdk\bin\java.exe" set "JAVA_HOME=%TEMP%\campus-jdk"
 )
 set "GRADLE_USER_HOME=%~dp0.gradle-home"
-call "%~dp0gradlew.bat" build --offline --console=plain
+set "OFFLINE_FLAG="
+if exist "%~dp0.gradle-home\caches\modules-2" set "OFFLINE_FLAG=--offline"
+call "%~dp0gradlew.bat" build %OFFLINE_FLAG% --console=plain
 if errorlevel 1 pause

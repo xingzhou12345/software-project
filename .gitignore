@@ -6,6 +6,7 @@ build/
 .idea/
 out/
 # 运行期生成的本地数据（csv 存储），首次启动会自动生成种子数据
-data/
+# 注意必须带前导 /，否则会误忽略 src/main/kotlin/edu/swjtu/campus/data/ 源码目录
+/data/
 # 日志
 *.log
