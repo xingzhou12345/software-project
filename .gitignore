@@ -1,0 +1,11 @@
+.gradle/
+.gradle-home/
+build/
+.tools/
+*.iml
+.idea/
+out/
+# 运行期生成的本地数据（csv 存储），首次启动会自动生成种子数据
+data/
+# 日志
+*.log
